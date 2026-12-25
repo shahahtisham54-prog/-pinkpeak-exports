@@ -1,0 +1,13 @@
+name: PinkPeak public runner availability probe
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/public-runner-probe.yml"
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm public GitHub-hosted runner
+        run: echo "PINKPEAK_PUBLIC_RUNNER_OK"
